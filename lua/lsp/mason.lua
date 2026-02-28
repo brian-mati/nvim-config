@@ -1,7 +1,7 @@
 require("mason").setup()
 require("mason-lspconfig").setup({
   "gopls",
-  "clangd"
+  "clangd",
   "ts_ls",
   "lua_ls",
   "svelte-language-server",
